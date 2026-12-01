@@ -1,0 +1,30 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated runtime output
+outputs/logs/*
+!outputs/logs/.gitkeep
+outputs/frames/*
+!outputs/frames/.gitkeep
+outputs/crops/*
+!outputs/crops/.gitkeep
+outputs/json/*
+!outputs/json/.gitkeep
+
+# Local model and media files
+assets/videos/*
+!assets/videos/.gitkeep
+assets/images/*
+!assets/images/.gitkeep
+assets/models/*
+!assets/models/.gitkeep
